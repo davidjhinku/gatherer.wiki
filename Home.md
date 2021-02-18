@@ -1,7 +1,7 @@
 Welcome to the Gatherer wiki!
 
-# Dinnr Design Docs
+# Gatherer Design Docs
 
-Dinnr Live (to be linked)
+[Gatherer Live](https://davidjhinku.github.io/gatherer/)
 
-* [Implementation Timeline]()
+* [Implementation Timeline](https://github.com/davidjhinku/gatherer/wiki/Implementation-Timeline)
